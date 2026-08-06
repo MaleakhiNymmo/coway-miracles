@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Lokasi - Coway Bandung Official</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#717786",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary": "#595c5e",
+                        "background": "#f8f9ff",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#233144",
+                        "on-tertiary-fixed": "#191c1e",
+                        "secondary-fixed": "#c0e8ff",
+                        "primary": "#0058bc",
+                        "tertiary-fixed": "#e0e3e5",
+                        "primary-container": "#0070eb",
+                        "inverse-primary": "#adc6ff",
+                        "primary-fixed": "#d8e2ff",
+                        "on-background": "#0d1c2f",
+                        "on-tertiary-fixed-variant": "#444749",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#fbfdff",
+                        "on-primary-container": "#fefcff",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#e6eeff",
+                        "on-surface-variant": "#414755",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#abe2ff",
+                        "surface-dim": "#ccdbf4",
+                        "secondary": "#2b657e",
+                        "primary-fixed-dim": "#adc6ff",
+                        "surface-bright": "#f8f9ff",
+                        "surface-tint": "#005bc1",
+                        "surface-variant": "#d5e3fd",
+                        "secondary-fixed-dim": "#98ceeb",
+                        "surface": "#f8f9ff",
+                        "outline-variant": "#c1c6d7",
+                        "on-primary-fixed": "#001a41",
+                        "on-primary-fixed-variant": "#004493",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#2c657f",
+                        "on-secondary-fixed-variant": "#074d65",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#d5e3fd",
+                        "on-secondary-fixed": "#001e2b",
+                        "tertiary-container": "#727577",
+                        "inverse-on-surface": "#ebf1ff",
+                        "tertiary-fixed-dim": "#c4c7c9",
+                        "surface-container-low": "#eff4ff",
+                        "on-surface": "#0d1c2f",
+                        "surface-container-high": "#dde9ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "stack-lg": "48px",
+                        "gutter": "24px",
+                        "stack-xl": "80px",
+                        "stack-sm": "12px",
+                        "container-max": "1280px",
+                        "stack-md": "24px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Public Sans"],
+                        "body-md": ["Public Sans"],
+                        "headline-md": ["Public Sans"],
+                        "body-lg": ["Public Sans"],
+                        "headline-lg-mobile": ["Public Sans"],
+                        "label-sm": ["Public Sans"],
+                        "display-lg": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "label-sm": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface antialiased flex flex-col min-h-screen pt-20">
+    <!-- Header Navigation -->
+    <header class="bg-white text-primary text-label-sm font-label-sm fixed w-full top-0 left-0 z-[100] shadow-md border-b border-outline-variant transition-all duration-300" id="main-header">
+        <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto relative">
+            <div class="flex items-center gap-4">
+                <button aria-label="Menu" class="md:hidden text-primary hover:text-primary-fixed transition-colors duration-200" onclick="document.getElementById('mobile-drawer').classList.remove('-translate-x-full'); document.getElementById('drawer-backdrop').classList.remove('hidden')">
+                    <span class="material-symbols-outlined text-[24px]">menu</span>
+                </button>
+                <a class="text-headline-lg font-headline-lg font-extrabold text-primary tracking-tighter" href="dashboard.html">coway</a>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 h-full">
+                <div class="group h-full flex items-center">
+                    <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 h-full flex items-center cursor-pointer" href="catalog_water_purif.html">Products</a>
+                    <div class="absolute top-full left-0 right-0 mx-auto pt-4 z-50 w-full max-w-[1200px] invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-300 ease-in-out transform translate-y-2 group-hover:translate-y-0">
+                        <div class="bg-surface-container-lowest rounded-2xl shadow-2xl p-10 border border-outline-variant/20">
+                            <div class="grid grid-cols-3 gap-x-12 gap-y-10">
+                <div class="flex flex-col gap-stack-sm">
+                  <div
+                    class="w-full h-40 rounded-xl overflow-hidden bg-surface-container-low shadow-sm flex items-center justify-center relative group/cat">
+                    <img src="https://coway.id/data/upload/images/f4da2f5689f8537add455535c55a5e51.png" alt="Water Purifier" class="w-full h-full object-cover group-hover/cat:scale-105 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-3">
+                      <span class="text-white font-bold text-sm">Water Purifier</span>
+                    </div>
+                  </div>
+                  <h3
+                    class="text-headline-md font-headline-md text-on-surface mt-unit pb-unit border-b border-outline-variant/30">
+                    <a class="hover:text-primary transition-colors" href="catalog_water_purif.html">Water Purifier</a>
+                  </h3>
+                  <div class="flex flex-col gap-unit mt-unit">
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=ombak">OMBAK</a>
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=villaem-ii">VILLAEM II</a>
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=neo-plus">NEO PLUS</a>
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=cinnamon">CINNAMON</a>
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=kristal-ice">COWAY KRISTAL ICE</a>
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=villaem-iii">VILLAEM III</a>
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=core">CORE</a>
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=slim-stand">SLIM STAND</a>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-stack-sm">
+                  <div
+                    class="w-full h-40 rounded-xl overflow-hidden bg-surface-container-low shadow-sm flex items-center justify-center relative group/cat">
+                    <img src="https://coway.id/data/upload/images/ea2f88e8b40c4dbc9dad4c1d432b699b.png" alt="Air Purifier" class="w-full h-full object-cover group-hover/cat:scale-105 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-3">
+                      <span class="text-white font-bold text-sm">Air Purifier</span>
+                    </div>
+                  </div>
+                  <h3
+                    class="text-headline-md font-headline-md text-on-surface mt-unit pb-unit border-b border-outline-variant/30">
+                    <a class="hover:text-primary transition-colors" href="catalog_air_purif.html">Air Purifier</a></h3>
+                  <div class="flex flex-col gap-unit mt-unit">
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=storm">STORM</a>
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=next-storm">NEXT STORM</a>
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=cartridge">CARTRIDGE</a>
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=noble-2">NOBLE 2</a>
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=squarefit">SQUAREFIT</a>
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=squarebig">SQUAREBIG</a>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-stack-sm">
+                  <div
+                    class="w-full h-40 rounded-xl overflow-hidden bg-surface-container-low shadow-sm flex items-center justify-center relative group/cat">
+                    <img src="https://coway.id/data/upload/images/6f68ac94c69e13e04941c35dd6dd179a.jpg" alt="Water Filter" class="w-full h-full object-cover group-hover/cat:scale-105 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-3">
+                      <span class="text-white font-bold text-sm">Outdoor Water Filter</span>
+                    </div>
+                  </div>
+                  <h3
+                    class="text-headline-md font-headline-md text-on-surface mt-unit pb-unit border-b border-outline-variant/30">
+                    <a class="hover:text-primary transition-colors" href="catalog_water_filter.html">Water Filter</a>
+                  </h3>
+                  <div class="flex flex-col gap-unit mt-unit">
+                    <a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                      href="master-product-detail.html?id=poe-23a">POE-23A</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+                    <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 h-full flex items-center cursor-pointer" href="heart-service.html">Service</a>
+                    <div class="absolute top-full left-1/2 -translate-x-1/2 pt-4 z-50 invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-300 ease-in-out transform translate-y-2 group-hover:translate-y-0">
+                        <div class="bg-surface-container-lowest rounded-2xl shadow-2xl p-8 w-[600px] border border-outline-variant/20">
+                                          <div class="grid grid-cols-2 gap-8">
+                <a href="heart-service.html" class="flex flex-col gap-4 group/serv">
+                  <div
+                    class="w-full h-40 rounded-xl overflow-hidden bg-surface-container-low flex items-center justify-center relative group-hover/serv:shadow-lg transition-all">
+                    <img src="https://coway.id/data/upload/images/eed4cd46912114112fdbea295b9228ab.jpg" alt="Heart Service" class="w-full h-full object-cover group-hover/serv:scale-105 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-4">
+                      <span class="text-white font-bold text-sm flex items-center gap-1.5"><span class="material-symbols-outlined text-primary-container text-base" style="font-variation-settings: 'FILL' 1;">favorite</span> Heart Service™</span>
+                    </div>
+                  </div>
+                  <span
+                    class="font-bold text-on-background text-body-md group-hover/serv:text-primary transition-colors">Heart
+                    Service™ (Perawatan Rutin)</span>
+                </a>
+                <a href="after-service.html" class="flex flex-col gap-4 group/serv">
+                  <div
+                    class="w-full h-40 rounded-xl overflow-hidden bg-surface-container-low flex items-center justify-center relative group-hover/serv:shadow-lg transition-all">
+                    <img src="https://coway.id/data/upload/images/43d1e3a9751b9c10172fb21c8cf035c9.png" alt="After Service" class="w-full h-full object-cover group-hover/serv:scale-105 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-4">
+                      <span class="text-white font-bold text-sm flex items-center gap-1.5"><span class="material-symbols-outlined text-primary-container text-base">build</span> After Service</span>
+                    </div>
+                  </div>
+                  <span
+                    class="font-bold text-on-background text-body-md group-hover/serv:text-primary transition-colors">After
+                    Service & Garansi</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="group h-full flex items-center relative">
+                    <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 h-full flex items-center cursor-pointer" href="about-us.html">Tentang Kami</a>
+                    <div class="absolute top-full left-1/2 -translate-x-1/2 pt-4 z-50 invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-300 ease-in-out transform translate-y-2 group-hover:translate-y-0">
+                        <div class="bg-surface-container-lowest rounded-2xl shadow-2xl p-10 w-[1000px] border border-outline-variant/20">
+                            <div class="grid grid-cols-4 gap-8">
+                                <a href="about-us.html" class="flex flex-col gap-4 group/item cursor-pointer">
+                                    <div class="w-full aspect-video rounded-xl bg-surface-container-low overflow-hidden">
+                                        <div class="w-full h-full bg-surface-container-highest/30 flex items-center justify-center">
+                                            <span class="material-symbols-outlined text-outline-variant">info</span>
+                                        </div>
+                                    </div>
+                                    <span class="font-bold text-on-background text-body-md group-hover/item:text-primary transition-colors">About Us</span>
+                                </a>
+                                <a href="projects.html" class="flex flex-col gap-4 group/item cursor-pointer">
+                                    <div class="w-full aspect-video rounded-xl bg-surface-container-low overflow-hidden">
+                                        <div class="w-full h-full bg-surface-container-highest/30 flex items-center justify-center">
+                                            <span class="material-symbols-outlined text-outline-variant">architecture</span>
+                                        </div>
+                                    </div>
+                                    <span class="font-bold text-on-background text-body-md group-hover/item:text-primary transition-colors">Our Projects</span>
+                                </a>
+                                <a href="about-us.html" class="flex flex-col gap-4 group/item cursor-pointer">
+                                    <div class="w-full aspect-video rounded-xl bg-surface-container-low overflow-hidden">
+                                        <div class="w-full h-full bg-surface-container-highest/30 flex items-center justify-center">
+                                            <span class="material-symbols-outlined text-outline-variant">auto_awesome</span>
+                                        </div>
+                                    </div>
+                                    <span class="font-bold text-on-background text-body-md group-hover/item:text-primary transition-colors">Inspiring Stories</span>
+                                </a>
+                                <a href="about-us.html" class="flex flex-col gap-4 group/item cursor-pointer">
+                                    <div class="w-full aspect-video rounded-xl bg-surface-container-low overflow-hidden">
+                                        <div class="w-full h-full bg-surface-container-highest/30 flex items-center justify-center">
+                                            <span class="material-symbols-outlined text-outline-variant">newspaper</span>
+                                        </div>
+                                    </div>
+                                    <span class="font-bold text-on-background text-body-md group-hover/item:text-primary transition-colors">Media</span>
+                                </a>
+                                <a href="about-us.html" class="flex flex-col gap-4 group/item cursor-pointer">
+                                    <div class="w-full aspect-video rounded-xl bg-surface-container-low overflow-hidden">
+                                        <div class="w-full h-full bg-surface-container-highest/30 flex items-center justify-center">
+                                            <span class="material-symbols-outlined text-outline-variant">directions_run</span>
+                                        </div>
+                                    </div>
+                                    <span class="font-bold text-on-background text-body-md group-hover/item:text-primary transition-colors">Coway Run</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a class="text-primary font-medium hover:text-primary transition-colors duration-200 h-full flex items-center border-b-2 border-primary" href="lokasi.html">Lokasi</a>
+                <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 h-full flex items-center" href="mitra.html">Mitra Coway</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <a class="hidden md:flex text-on-surface-variant hover:text-primary transition-colors" href="#">
+                    <span class="material-symbols-outlined">search</span>
+                </a>
+                <a class="hidden md:flex text-on-surface-variant hover:text-primary transition-colors" href="#">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                </a>
+                <a href="https://wa.me/6281231239088" target="_blank" class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-sm hover:opacity-90 hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 flex items-center gap-2">Hubungi Kami</a>
+            </div>
+        </div>
+    </header>
+    <div class="fixed inset-y-0 left-0 z-[120] flex flex-col p-6 bg-surface text-primary text-body-lg font-body-lg rounded-r-xl h-full w-80 shadow-2xl transform transition-transform duration-300 ease-in-out md:hidden -translate-x-full" id="mobile-drawer">
+        <div class="flex justify-between items-center mb-8 border-b border-surface-container-low pb-4">
+            <span class="text-headline-md font-headline-md text-primary font-bold">Menu</span>
+            <button class="text-on-surface-variant hover:text-primary" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full'); document.getElementById('drawer-backdrop').classList.add('hidden')">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <nav class="flex flex-col gap-2 overflow-y-auto">
+            <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="dashboard.html">
+                <span class="material-symbols-outlined">home</span> Beranda
+            </a>
+            <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="catalog_water_purif.html">
+                <span class="material-symbols-outlined">water_drop</span> Water Purifier
+            </a>
+            <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="catalog_air_purif.html">
+                <span class="material-symbols-outlined">air</span> Air Purifier
+            </a>
+            <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="catalog_water_filter.html">
+                <span class="material-symbols-outlined">filter_alt</span> Water Filter
+            </a>
+            <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="heart-service.html">
+                <span class="material-symbols-outlined">favorite</span> Heart Service™
+            </a>
+            <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="after-service.html">
+                <span class="material-symbols-outlined">build</span> After Service
+            </a>
+            <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="about-us.html">
+                <span class="material-symbols-outlined">info</span> Tentang Kami
+            </a>
+            <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="projects.html">
+                <span class="material-symbols-outlined">architecture</span> Our Projects
+            </a>
+            <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="lokasi.html">
+                <span class="material-symbols-outlined">location_on</span> Lokasi
+            </a>
+            <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="mitra.html">
+                <span class="material-symbols-outlined">handshake</span> Mitra Coway
+            </a>
+        </nav>
+        <div class="mt-auto pt-6 border-t border-surface-container-low">
+            <a href="https://wa.me/6281231239088" target="_blank" class="w-full bg-primary text-on-primary py-3 rounded-xl font-bold flex items-center justify-center gap-2 text-center">
+                <span class="material-symbols-outlined text-sm">chat</span> Hubungi Kami
+            </a>
+        </div>
+    </div>
+    <div class="fixed inset-0 bg-on-background/40 z-[110] transition-opacity md:hidden hidden backdrop-blur-sm" id="drawer-backdrop" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full'); this.classList.add('hidden')"></div>
+    <!-- Page Header -->
+    <header class="bg-surface-container-low py-12 md:py-16 text-center border-b border-surface-variant mt-4">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <h1 class="font-display-lg text-display-lg text-on-surface mb-4">Kunjungi Showroom Kami</h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Rasakan langsung pengalaman
+                menggunakan produk Coway terbaik di kota Bandung.</p>
+        </div>
+    </header>
+    <!-- Main Content -->
+    <main class="flex-grow">
+        <!-- Location & Contact Grid -->
+        <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg md:py-stack-xl">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <!-- Left Column (Map) -->
+                <div
+                    class="rounded-[24px] overflow-hidden shadow-[0_8px_30px_rgb(0,40,80,0.05)] h-[450px] bg-surface-variant relative flex items-center justify-center group cursor-pointer transition-transform hover:-translate-y-1">
+                    <div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-60 mix-blend-multiply pointer-events-none"
+                        data-alt="A highly detailed overhead view of a clean, modern city map focusing on a specific downtown intersection. The map is rendered in a soft, light-mode palette with subtle blue and gray tones, emphasizing a corporate modern aesthetic. The lighting is even and bright, giving a pristine and reliable feel. Soft ambient shadows provide depth to the structural elements."
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCJS_o34NtOq0wr3aKZBVnXl-F-XaOeOMmZf434szpRVISGiazd9Sg6OE1TGtD_WTmmYX8VSusDcKSQN4At2CP_s1h4ZtgWHfw8bL7WrxJapAeBoL63QzWGAGM4vm5fQIiyLuvQc7PYRtY9tGzaZkr3wyjzH870zxbL2chFsS0kKZNJXWXTF30tpukKV4NINcRdI1EyhW-w1OZsISovDYHXaOAGtmjY5RjHRCvTUquQIf0C0G2iaqUe')">
+                    </div>
+                    <div
+                        class="relative z-10 bg-surface-container-lowest p-6 rounded-full shadow-lg flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                        <span class="material-symbols-outlined text-primary text-5xl" data-icon="location_on"
+                            data-weight="fill" style="font-variation-settings: 'FILL' 1;">location_on</span>
+                    </div>
+                </div>
+                <!-- Right Column (Details) -->
+                <div
+                    class="bg-surface-container-lowest p-8 md:p-10 rounded-[24px] shadow-[0_8px_30px_rgb(0,40,80,0.05)] h-full flex flex-col justify-center">
+                    <h2 class="font-headline-lg text-headline-lg text-on-surface mb-8">Coway Bandung Official</h2>
+                    <ul class="space-y-6 mb-10">
+                        <li class="flex items-start gap-4 text-on-surface-variant group">
+                            <div
+                                class="bg-surface-container p-3 rounded-full text-primary group-hover:bg-primary-fixed transition-colors">
+                                <span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+                            </div>
+                            <div class="pt-1">
+                                <p class="font-body-md text-body-md">Jl. Buah Batu No. 61, Malabar, Kecamatan
+                                    Lengkong,<br />Kota Bandung, Jawa Barat 40262</p>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-4 text-on-surface-variant group">
+                            <div
+                                class="bg-surface-container p-3 rounded-full text-primary group-hover:bg-primary-fixed transition-colors">
+                                <span class="material-symbols-outlined" data-icon="call">call</span>
+                            </div>
+                            <p class="font-body-md text-body-md">+62 812-3123-9088</p>
+                        </li>
+                        <li class="flex items-center gap-4 text-on-surface-variant group">
+                            <div
+                                class="bg-surface-container p-3 rounded-full text-primary group-hover:bg-primary-fixed transition-colors">
+                                <span class="material-symbols-outlined" data-icon="mail">mail</span>
+                            </div>
+                            <p class="font-body-md text-body-md">sales@cowaybandungofficial.com</p>
+                        </li>
+                        <li class="flex items-start gap-4 text-on-surface-variant group">
+                            <div
+                                class="bg-surface-container p-3 rounded-full text-primary group-hover:bg-primary-fixed transition-colors">
+                                <span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+                            </div>
+                            <div class="pt-1">
+                                <p class="font-body-md text-body-md">Senin - Jumat: 09.00 - 17.00 WIB<br />Sabtu -
+                                    Minggu: Tutup</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="mt-auto flex flex-col sm:flex-row gap-4 pt-6 border-t border-surface-variant">
+                        <a class="bg-primary hover:bg-primary-container-low text-on-primary py-3 px-6 rounded-[12px] font-label-sm text-label-sm flex-1 text-center flex justify-center items-center gap-2 transition-all shadow-[0_4px_14px_0_rgba(0,40,80,0.05)] hover:shadow-[0_6px_20px_0_rgba(0,40,80,0.1)] hover:-translate-y-0.5"
+                            href="#">
+                            <span class="material-symbols-outlined text-[20px]" data-icon="map">map</span>
+                            Buka di Google Maps
+                        </a>
+                        <a class="border-2 border-primary text-primary hover:bg-surface-container py-3 px-6 rounded-[12px] font-label-sm text-label-sm flex-1 text-center flex justify-center items-center gap-2 transition-all hover:-translate-y-0.5"
+                            href="#">
+                            <span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+                            Chat WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-inverse-surface text-surface-variant py-stack-xl">
+        <div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
+            <div class="col-span-1 md:col-span-1">
+                <h3 class="font-headline-md text-headline-md text-surface-bright mb-6">Coway Bandung</h3>
+                <p class="text-body-md text-surface-variant/70 mb-4 leading-relaxed">
+                    Pusat layanan resmi Coway untuk wilayah Bandung dan sekitarnya. Menyediakan solusi air dan udara
+                    bersih untuk keluarga Anda.
+                </p>
+                <div class="flex gap-4">
+                    <span
+                        class="material-symbols-outlined p-2 bg-surface-variant/10 rounded-full hover:bg-primary hover:text-white cursor-pointer transition-colors">qr_code_2</span>
+                    <span
+                        class="material-symbols-outlined p-2 bg-surface-variant/10 rounded-full hover:bg-primary hover:text-white cursor-pointer transition-colors">public</span>
+                    <span
+                        class="material-symbols-outlined p-2 bg-surface-variant/10 rounded-full hover:bg-primary hover:text-white cursor-pointer transition-colors">chat</span>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-surface-bright mb-6">Quick Links</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a class="hover:text-primary transition-colors" href="about-us.html">Tentang Kami</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="projects.html">Our Projects</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="heart-service.html">Heart Service™</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="after-service.html">Layanan Purna Jual</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-surface-bright mb-6">Contact Us</h4>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex items-start gap-2">
+                        <span class="material-symbols-outlined text-primary text-lg">location_on</span>
+                        <span>Jl. Buah Batu No. 123, Bandung, Jawa Barat 40265</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-lg">phone</span>
+                        <span>+62 22 1234 5678</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-lg">mail</span>
+                        <span>halo@cowaybandung.id</span>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-surface-bright mb-6">Working Hours</h4>
+                <p class="text-sm text-surface-variant/70 mb-4">
+                    Senin - Jumat: 09:00 - 18:00<br />
+                    Sabtu: 09:00 - 15:00<br />
+                    Minggu: Tutup
+                </p>
+                <div class="bg-primary/20 p-4 rounded-xl border border-primary/30">
+                    <p class="text-xs font-bold text-primary mb-1">CUSTOMER CENTER</p>
+                    <p class="text-lg font-bold text-surface-bright">1500-269</p>
+                </div>
+            </div>
+        </div>
+        <div
+            class="max-w-container-max mx-auto px-margin-desktop mt-stack-lg pt-8 border-t border-surface-variant/10 flex flex-col md:flex-row justify-between items-center text-xs text-surface-variant/50">
+            <p>© 2024 Coway Bandung. All Rights Reserved.</p>
+            <div class="flex gap-6 mt-4 md:mt-0">
+                <a class="hover:text-primary" href="dashboard.html">Sitemap</a>
+                <a class="hover:text-primary" href="mitra.html">Career</a>
+                <a class="hover:text-primary" href="about-us.html">Corporate Policy</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Header & Mobile Drawer Helper
+        const drawer = document.getElementById('mobile-drawer');
+        const backdrop = document.getElementById('drawer-backdrop');
+        if (drawer && backdrop) {
+            const observer = new MutationObserver((mutations) => {
+                mutations.forEach((mutation) => {
+                    if (mutation.attributeName === 'class') {
+                        if (drawer.classList.contains('-translate-x-full')) {
+                            backdrop.classList.add('hidden');
+                        } else {
+                            backdrop.classList.remove('hidden');
+                        }
+                    }
+                });
+            });
+            observer.observe(drawer, { attributes: true });
+        }
+    </script>
+</body>
+
+</html>
