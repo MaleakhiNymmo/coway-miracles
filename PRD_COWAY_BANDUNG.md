@@ -25,7 +25,7 @@
 
 | Persona | Profil | Kebutuhan Utama | Touchpoint / Halaman Kunci |
 |---|---|---|---|
-| **B2C Homeowner / Family** | Pasangan muda / keluarga peduli kesehatan di Bandung & sekitarnya | Air minum higienis tanpa galon, udara ruangan bersih & bebas alergen, kemudahan cicilan & perawatan berkala | `dashboard.html`, `catalog_water_purif.html`, `catalog_air_purif.html`, `heart-service.html` |
+| **B2C Homeowner / Family** | Pasangan muda / keluarga peduli kesehatan di Bandung & sekitarnya | Air minum higienis tanpa galon, udara ruangan bersih & bebas alergen, kemudahan cicilan & perawatan berkala | `index.html`, `catalog_water_purif.html`, `catalog_air_purif.html`, `heart-service.html` |
 | **B2B Corporate & Commercial** | Pemilik kafe, hotel, perkantoran, klinik, gym, sekolah | Kebutuhan air minum kapasitas tinggi, udara steril area kerja, invoice & skema sewa korporasi | `projects.html`, `about-us.html`, CTA WhatsApp Corporate |
 | **Calon Mitra (HP / Cody)** | Individu mencari penghasilan tambahan / jenjang karir fleksibel | Informasi sistem komisi, fleksibilitas kerja, program pelatihan | `mitra.html` |
 | **Existing Customer** | Pengguna produk Coway yang ingin mengajukan perbaikan / relokasi | Jadwal kunjungan Cody, klaim garansi, suku cadang original | `after-service.html`, Customer Care hotline |
@@ -36,7 +36,7 @@
 
 ```
 Root (/)
-├── dashboard.html (Beranda Utama)
+├── index.html (Beranda Utama)
 ├── Products (Katalog Produk)
 │   ├── catalog_water_purif.html (Katalog Water Purifier: Ombak, Villaem II, Neo Plus, Cinnamon, Kristal Ice, dll.)
 │   ├── catalog_air_purif.html (Katalog Air Purifier: Storm, Next Storm, Cartridge, Noble 2, Squarefit, Squarebig)
@@ -73,7 +73,7 @@ Root (/)
 ### 4.3 Standardized Header Navigation
 - **Behavior:** Fixed `top-0`, sticky with subtle drop-shadow and border-bottom on scroll.
 - **Desktop Navigation:**
-  - **Logo:** `coway` (Bold tracking-tighter) link ke `dashboard.html`.
+  - **Logo:** `coway` (Bold tracking-tighter) link ke `index.html`.
   - **Mega Menu (Products):** Dropdown hover 3 kolom (*Water Purifier*, *Air Purifier*, *Water Filter*).
   - **Dropdown Menu (Service):** 2 card visual (*Heart Service™*, *After Service*).
   - **Dropdown Menu (Tentang Kami):** Grid card links (*About Us*, *Our Projects*, *Inspiring Stories*, *Media*, *Coway Run*).
@@ -97,7 +97,7 @@ Root (/)
 
 ## 5. Detailed Page Specifications
 
-### 5.1 `dashboard.html` (Home Page)
+### 5.1 `index.html` (Home Page)
 - **Hero Banner:** Visual produk utama, value proposition ("Solusi Air & Udara Murni"), CTA konsultasi.
 - **Product Highlights:** Tab selector kategori produk unggulan (Water & Air Purifier).
 - **Technology & Science Section:** Penjelasan filtrasi Reverse Osmosis (RO) dan True HEPA.
