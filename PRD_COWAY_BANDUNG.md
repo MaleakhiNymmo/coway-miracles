@@ -78,7 +78,7 @@ Root (/)
   - **Dropdown Menu (Service):** 2 card visual (*Heart Service™*, *After Service*).
   - **Dropdown Menu (Tentang Kami):** Grid card links (*About Us*, *Our Projects*, *Inspiring Stories*, *Media*, *Coway Run*).
   - **Direct Links:** *Lokasi* (`lokasi.html`), *Mitra Coway* (`mitra.html`).
-  - **Action Button:** "Hubungi Kami" (`https://wa.me/6281231239088`).
+  - **Action Button:** "Hubungi Kami" (`https://wa.me/6281322787696`).
 - **Mobile Navigation:**
   - Hamburger toggle button (`md:hidden`).
   - Side Drawer (`#mobile-drawer`) with smooth slide-in transform (`-translate-x-full`).
@@ -164,7 +164,7 @@ Rules:
    - Background: #f8fafc
    - Surface Container Lowest: #ffffff
    - Inverse Surface: #0f172a
-5. WhatsApp CTA Link: https://wa.me/6281231239088
+5. WhatsApp CTA Link: https://wa.me/6281322787696
 ```
 
 ---
