@@ -6,8 +6,15 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>Our Projects - Coway Bandung Official</title>
+  <meta name="description" content="Kenali Coway Bandung, pusat layanan resmi Coway untuk wilayah Bandung dan sekitarnya. Solusi air dan udara bersih terpercaya.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tentang Kami - Coway Bandung Official">
+  <meta property="og:description" content="Kenali Coway Bandung, pusat layanan resmi Coway untuk wilayah Bandung dan sekitarnya. Solusi air dan udara bersih terpercaya.">
+  <meta property="og:locale" content="id_ID">
+  <link rel="icon"
+    href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="%23e60012"/><text x="16" y="23" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="white" text-anchor="middle">C</text></svg>'>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700;800&amp;display=swap"
         rel="stylesheet" />
     <link
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
@@ -89,13 +96,13 @@
                         "unit": "8px"
                     },
                     "fontFamily": {
-                        "label-sm": ["Public Sans"],
-                        "body-lg": ["Public Sans"],
-                        "body-md": ["Public Sans"],
-                        "headline-lg": ["Public Sans"],
-                        "headline-lg-mobile": ["Public Sans"],
-                        "headline-md": ["Public Sans"],
-                        "display-lg": ["Public Sans"]
+                        "label-sm": ["Noto Sans", "sans-serif"],
+                        "body-lg": ["Noto Sans", "sans-serif"],
+                        "body-md": ["Noto Sans", "sans-serif"],
+                        "headline-lg": ["Noto Sans", "sans-serif"],
+                        "headline-lg-mobile": ["Noto Sans", "sans-serif"],
+                        "headline-md": ["Noto Sans", "sans-serif"],
+                        "display-lg": ["Noto Sans", "sans-serif"]
                     },
                     "fontSize": {
                         "label-sm": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }],
@@ -352,10 +359,10 @@
                     href="mitra.html">Mitra Coway</a>
             </nav>
             <div class="flex items-center gap-4">
-                <a class="hidden md:flex text-on-surface-variant hover:text-primary transition-colors" href="#">
+                <a class="hidden md:flex text-on-surface-variant hover:text-primary transition-colors cursor-pointer" onclick="alert('Fitur segera hadir!'); return false;">
                     <span class="material-symbols-outlined">search</span>
                 </a>
-                <a class="hidden md:flex text-on-surface-variant hover:text-primary transition-colors" href="#">
+                <a class="hidden md:flex text-on-surface-variant hover:text-primary transition-colors cursor-pointer" onclick="alert('Fitur segera hadir!'); return false;">
                     <span class="material-symbols-outlined">shopping_cart</span>
                 </a>
                 <a href="https://wa.me/6281322787696" target="_blank"
@@ -427,181 +434,65 @@
         onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full'); this.classList.add('hidden')">
     </div>
     <!-- Main Content -->
+    
     <main class="pt-20">
         <!-- Hero Section -->
         <section
             class="bg-surface-container-low py-16 md:py-stack-xl text-center px-margin-mobile md:px-margin-desktop">
             <div class="max-w-4xl mx-auto">
-                <h1 class="font-display-lg text-display-lg md:text-[56px] text-on-surface mb-6">Proyek Kami</h1>
+                <span class="px-4 py-1.5 bg-secondary-fixed text-primary rounded-full font-label-sm text-label-sm uppercase tracking-wider mb-4 inline-block">Company Profile</span>
+                <h1 class="font-display-lg text-display-lg md:text-[56px] text-on-surface mb-6">Tentang Coway</h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                    Solusi air dan udara bersih untuk berbagai sektor bisnis, institusi, dan ruang komersial di seluruh
-                    Indonesia.
+                    The Best Life Solution Company. Kami hadir sejak 1989 untuk memberikan solusi air dan udara bersih terbaik bagi keluarga.
                 </p>
             </div>
         </section>
-        <!-- Projects Gallery -->
-        <section class="py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-            <!-- Tabs -->
-            <div class="flex flex-wrap justify-center gap-4 mb-12">
-                <button
-                    class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-sm text-label-sm shadow-sm transition-transform hover:-translate-y-0.5">Semua</button>
-                <button
-                    class="bg-surface-container-lowest text-on-surface-variant border border-outline-variant px-6 py-2 rounded-full font-label-sm text-label-sm hover:bg-surface-container-low transition-all">Corporate
-                    Office</button>
-                <button
-                    class="bg-surface-container-lowest text-on-surface-variant border border-outline-variant px-6 py-2 rounded-full font-label-sm text-label-sm hover:bg-surface-container-low transition-all">Cafe
-                    &amp; Resto</button>
-                <button
-                    class="bg-surface-container-lowest text-on-surface-variant border border-outline-variant px-6 py-2 rounded-full font-label-sm text-label-sm hover:bg-surface-container-low transition-all">Hospital
-                    &amp; Clinic</button>
-                <button
-                    class="bg-surface-container-lowest text-on-surface-variant border border-outline-variant px-6 py-2 rounded-full font-label-sm text-label-sm hover:bg-surface-container-low transition-all">Education</button>
-            </div>
-            <!-- Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Card 1 -->
-                <div
-                    class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-ambient hover:shadow-ambient-hover transition-all duration-500 group">
-                    <div class="relative h-64 overflow-hidden">
-                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                            data-alt="A modern, high-end corporate office interior in Bandung, featuring a bright, airy open-plan workspace. The lighting is soft and natural, emphasizing a clean, contemporary aesthetic with deep blue accents and pristine white desks. In the corner, a sleek floor-standing water purifier is subtly integrated into the premium wellness-focused design."
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAucSWDLOK43gajAYDxllkq6kbJWRh5OmBmCU-ZHlV4hi6lC4txsgf4CvvErvRcyFbsjLIjqK6wJewBwVQhoXMMuulNk6BXxKELDz5iv8NuATMxDIIqyjqQt1x-CTaKFGPwoaVA-WIVZHE0NjHEZKzZt1swe5mcKc7QMPjW0i1NEHCqNfzcXe6yffd9cY8umETlV0HsvWfeOmy9FGk2Za_PqqkUtzMP2ucfg3VLmeCXUrbfkyqSOvgL" />
-                        <div
-                            class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm backdrop-blur-sm bg-opacity-90">
-                            Corporate</div>
-                    </div>
-                    <div class="p-8">
-                        <h3
-                            class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-primary transition-colors">
-                            Tech Startup HQ Bandung</h3>
-                        <p class="font-body-md text-body-md text-on-surface-variant">Instalasi 5 unit Core (Floor
-                            Standing) untuk kebutuhan 100+ karyawan.</p>
-                    </div>
+
+        <!-- Vision & Mission -->
+        <section class="py-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center">
+                <div class="relative rounded-3xl overflow-hidden shadow-ambient h-[400px]">
+                    <img alt="Coway Vision" class="w-full h-full object-cover" src="https://coway.id/data/upload/images/6df54171edb8ac5ea935948b23fcf13e.png">
                 </div>
-                <!-- Card 2 -->
-                <div
-                    class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-ambient hover:shadow-ambient-hover transition-all duration-500 group">
-                    <div class="relative h-64 overflow-hidden">
-                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                            data-alt="An aesthetic, high-end local coffee roastery interior. The space features warm wood tones, minimalist white countertops, and soft, inviting ambient lighting. A sophisticated water purifier sits elegantly next to professional espresso machines, blending seamlessly into the modern, artisanal, and clean wellness-oriented environment."
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAflhPUiD9G9oxsPEjyAvORiu600Njlsjj8ydCLBcMxgQKjdE5rAFVL84AA0vd47WQtFTXDWssfo1rTPAGs5cPyp526bFH-fae2KKzpiU68E_YpdJ_htVql-z0uQzty1SF5poyzFrk1v5wrktmeoj2rWf4BYwUxY5WXzPLCiud3MCKAku9xVOceLlbw65azpbb5dhK7tRc8Z_E8Dgq5sAEiyfEogW7Z_OjFxa-D3ScTpMJFNO7YCWTo" />
-                        <div
-                            class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm backdrop-blur-sm bg-opacity-90">
-                            Cafe &amp; Resto</div>
+                <div class="flex flex-col gap-stack-md">
+                    <div>
+                        <h2 class="font-headline-lg text-headline-lg text-on-surface">Visi & Misi Kami</h2>
                     </div>
-                    <div class="p-8">
-                        <h3
-                            class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-primary transition-colors">
-                            Local Coffee Roastery</h3>
-                        <p class="font-body-md text-body-md text-on-surface-variant">Penggunaan Ombak Water Purifier
-                            untuk konsistensi rasa kopi dan air minum pengunjung.</p>
-                    </div>
-                </div>
-                <!-- Card 3 -->
-                <div
-                    class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-ambient hover:shadow-ambient-hover transition-all duration-500 group">
-                    <div class="relative h-64 overflow-hidden">
-                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                            data-alt="A pristine, modern hospital lobby and waiting area. The aesthetic is ultra-clean, clinical yet welcoming, with soft white and light blue tones. Natural light floods the space. A sleek, modern air purifier stands near comfortable seating, emphasizing health, safety, and a premium healthcare environment."
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0x6qeD9d4dQZZngcGkvFwvxMDamqRym3T5_iEIzzwn_xMBgB_NaQDn_EyCFaSyp9hBqVckGu5PFMWRO9mRV08bOyoKFOgdl7308cXvCCOA9FcCKhnZqCA-LTS6Y3IWGkalNqSj_G24GBjGyvaw61oQh8_Hi6TlgAUE3FA7aC3bznggdZ_3g08UWfBJ8hP0zW4RUWeCB0-_68G2BrGO7quRQCvVHSqIpk7zS2ki6YyDzRO_AGIrRfB" />
-                        <div
-                            class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm backdrop-blur-sm bg-opacity-90">
-                            Healthcare</div>
-                    </div>
-                    <div class="p-8">
-                        <h3
-                            class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-primary transition-colors">
-                            Klinik Utama Bandung</h3>
-                        <p class="font-body-md text-body-md text-on-surface-variant">Pemasangan Air Purifier Storm di
-                            ruang tunggu untuk mencegah penyebaran virus udara.</p>
-                    </div>
-                </div>
-                <!-- Card 4 -->
-                <div
-                    class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-ambient hover:shadow-ambient-hover transition-all duration-500 group">
-                    <div class="relative h-64 overflow-hidden">
-                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                            data-alt="A premium, modern fitness center interior. The space is bright and energetic, with clean lines, minimalist gym equipment, and large mirrors. The lighting is crisp and invigorating. A large-capacity, elegant water purifier is centrally located in a sleek hydration station, reflecting a high-end wellness aesthetic."
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA0tyRyowzT-4ZVom4EzI-DM0Xp6eHsiUgh3NuNjNGc1_95MWeqJOYr1pMKNd9i5KaDrqNSphAImz7A3MiJ2n6fIe3vtEmRi_ip-1qI5cGYybo5yZIJQOpSS_HstzUa1G75kPTDtq2wK1SeBr2J2cxclptYMiZ_73wwgl7jo8L3IV01mmsJNyKmxrLxKrAc96EsADGtvkPnE3bBxZODlegDX-C5A5s7rJP6fciD503_82T8gmtQq_8" />
-                        <div
-                            class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm backdrop-blur-sm bg-opacity-90">
-                            Fitness &amp; Sport</div>
-                    </div>
-                    <div class="p-8">
-                        <h3
-                            class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-primary transition-colors">
-                            Premium Fitness Center</h3>
-                        <p class="font-body-md text-body-md text-on-surface-variant">Suplai air hidrasi maksimal dengan
-                            kapasitas tangki besar Villaem II.</p>
-                    </div>
-                </div>
-                <!-- Card 5 -->
-                <div
-                    class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-ambient hover:shadow-ambient-hover transition-all duration-500 group">
-                    <div class="relative h-64 overflow-hidden">
-                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                            data-alt="A collaborative, vibrant co-working space interior on Braga street. The design merges modern minimalism with subtle heritage touches. Soft natural lighting highlights ergonomic workstations in clean white and light blue. A sleek desktop water purifier sits seamlessly in a modern pantry area, showcasing accessible wellness."
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbK3nA_FDAUbqvfKRTMhj4e6DxIrQcNjSPT-IAB-_IrzgZ-znJPAu2rp9NpbdLmfCmv39MHUVwvGeTYEBmTrW40yzyadtWx8gb8bO1jFryzzYwp7ceIS5qQXmXqxdljteglwJIF-MlZ3zOlzzpAwx6de7ZlcpGw5bR9c6xK6VTiZyH-_q8pdaBnGwr2TivyQ-buS6qRSM4yW_2OjB3jTHRAxF3Y1WZh8nZhQY6ihTEHHs9UVNzha5k" />
-                        <div
-                            class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm backdrop-blur-sm bg-opacity-90">
-                            Corporate</div>
-                    </div>
-                    <div class="p-8">
-                        <h3
-                            class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-primary transition-colors">
-                            Co-Working Space Braga</h3>
-                        <p class="font-body-md text-body-md text-on-surface-variant">Solusi hemat galon dengan
-                            pemasangan Neo Plus di setiap lantai.</p>
-                    </div>
-                </div>
-                <!-- Card 6 -->
-                <div
-                    class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-ambient hover:shadow-ambient-hover transition-all duration-500 group">
-                    <div class="relative h-64 overflow-hidden">
-                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                            data-alt="A tranquil, modern university library reading room. The atmosphere is quiet and focused, with rows of neat desks bathed in soft, diffused light. The aesthetic is clean, academic, and calm, utilizing white and subtle blue tones. A sleek, unobtrusive air purifier operates quietly in the background, promoting clean air and focus."
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmAE7DOm6ps57XXkUtZ0-nSAa5agI3NBAJHXyA5G4Rqb8tU4UNjoSzbPgJ1VjKVE6jLWh2rd8sHLtAOkGUFxWO4BzSUh5FLIZ7vIcVfBsSnSLAGuwCZ_nH8WS3yVJcT6BTsqLc14yyw21h_A_VVfI1yyQrhmR-70Dh-qmcbE8XXkYqHVZOQSQvh79w6KWcDxsq3tTsZ0HKDzTOs5NLgUW2VvWcAGmh3QW63tDrBtpvmnCnzfHpWNnP" />
-                        <div
-                            class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm backdrop-blur-sm bg-opacity-90">
-                            Education</div>
-                    </div>
-                    <div class="p-8">
-                        <h3
-                            class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-primary transition-colors">
-                            Perpustakaan Universitas</h3>
-                        <p class="font-body-md text-body-md text-on-surface-variant">Udara bersih dan senyap untuk ruang
-                            baca menggunakan Air Purifier Cartridge.</p>
+                    <div class="space-y-4 text-on-surface-variant font-body-md text-body-md">
+                        <p>
+                            <strong>Visi:</strong> Menjadi "The Best Life Solution Company" yang tidak hanya menyediakan produk inovatif, tetapi juga meningkatkan kualitas hidup konsumen secara menyeluruh melalui air dan udara yang murni.
+                        </p>
+                        <p>
+                            <strong>Misi:</strong> Menjadikan dunia tempat yang lebih baik dengan menyediakan kehidupan yang bersih, aman, dan sehat. Kami berinvestasi besar pada Research & Development (R&D) untuk memastikan standar tertinggi dalam sistem penyaringan.
+                        </p>
                     </div>
                 </div>
             </div>
         </section>
-        <!-- Call to Action -->
-        <section class="py-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-            <div
-                class="bg-inverse-surface rounded-[2rem] p-10 md:p-16 text-center shadow-ambient relative overflow-hidden">
-                <!-- Abstract Background Elements -->
-                <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none opacity-20">
-                    <div
-                        class="absolute -top-24 -left-24 w-96 h-96 bg-primary-container rounded-full mix-blend-multiply filter blur-3xl">
-                    </div>
-                    <div
-                        class="absolute -bottom-24 -right-24 w-96 h-96 bg-secondary-container rounded-full mix-blend-multiply filter blur-3xl">
-                    </div>
+
+        <!-- Stats/Facts -->
+        <section class="bg-primary text-on-primary py-stack-xl px-margin-mobile md:px-margin-desktop">
+            <div class="max-w-container-max mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <h3 class="text-4xl font-extrabold mb-2">1989</h3>
+                    <p class="text-primary-fixed font-body-md">Didirikan di Korea</p>
                 </div>
-                <div class="relative z-10 max-w-3xl mx-auto">
-                    <h2
-                        class="font-display-lg text-[32px] md:text-[40px] leading-tight font-bold text-on-tertiary mb-6">
-                        Tingkatkan Kualitas Bisnis Anda Bersama Coway</h2>
-                    <p class="font-body-lg text-body-lg text-surface-variant mb-10">Dapatkan penawaran dan konsultasi
-                        khusus untuk kebutuhan korporasi dan komersial.</p>
-                    <button
-                        class="bg-on-tertiary text-inverse-surface font-label-sm text-label-sm px-8 py-4 rounded-xl hover:bg-surface-container-low transition-all duration-300 shadow-lg hover:-translate-y-1">
-                        Hubungi Tim Corporate
-                    </button>
+                <div>
+                    <h3 class="text-4xl font-extrabold mb-2">60+</h3>
+                    <p class="text-primary-fixed font-body-md">Negara Tujuan Ekspor</p>
+                </div>
+                <div>
+                    <h3 class="text-4xl font-extrabold mb-2">370+</h3>
+                    <p class="text-primary-fixed font-body-md">Peneliti di R&D Center</p>
+                </div>
+                <div>
+                    <h3 class="text-4xl font-extrabold mb-2">6 Juta+</h3>
+                    <p class="text-primary-fixed font-body-md">Pelanggan Global</p>
                 </div>
             </div>
         </section>
     </main>
+    
     <!-- Footer -->
     <footer class="bg-inverse-surface text-surface-variant py-stack-xl">
         <div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
@@ -612,12 +503,15 @@
                     bersih untuk keluarga Anda.
                 </p>
                 <div class="flex gap-4">
-                    <span
-                        class="material-symbols-outlined p-2 bg-surface-variant/10 rounded-full hover:bg-primary hover:text-white cursor-pointer transition-colors">qr_code_2</span>
-                    <span
-                        class="material-symbols-outlined p-2 bg-surface-variant/10 rounded-full hover:bg-primary hover:text-white cursor-pointer transition-colors">public</span>
-                    <span
-                        class="material-symbols-outlined p-2 bg-surface-variant/10 rounded-full hover:bg-primary hover:text-white cursor-pointer transition-colors">chat</span>
+                    <a href="https://www.instagram.com/coway.id" target="_blank" aria-label="Instagram Coway"
+  class="p-2 bg-surface-variant/10 rounded-full hover:bg-primary hover:text-white transition-colors"><span
+    class="material-symbols-outlined">photo_camera</span></a>
+<a href="https://coway.id" target="_blank" aria-label="Website Coway Indonesia"
+  class="p-2 bg-surface-variant/10 rounded-full hover:bg-primary hover:text-white transition-colors"><span
+    class="material-symbols-outlined">public</span></a>
+<a href="https://wa.me/6281322787696" target="_blank" aria-label="WhatsApp Coway Bandung"
+  class="p-2 bg-surface-variant/10 rounded-full hover:bg-primary hover:text-white transition-colors"><span
+    class="material-symbols-outlined">chat</span></a>
                 </div>
             </div>
             <div>
@@ -636,11 +530,11 @@
                 <ul class="space-y-4 text-sm">
                     <li class="flex items-start gap-2">
                         <span class="material-symbols-outlined text-primary text-lg">location_on</span>
-                        <span>Jl. Buah Batu No. 123, Bandung, Jawa Barat 40265</span>
+                        <span>Jl. Buah Batu No. 61, Malabar, Kecamatan Lengkong, Kota Bandung, Jawa Barat 40262</span>
                     </li>
                     <li class="flex items-center gap-2">
                         <span class="material-symbols-outlined text-primary text-lg">phone</span>
-                        <span>+62 22 1234 5678</span>
+                        <span>+62 812-3123-9088</span>
                     </li>
                     <li class="flex items-center gap-2">
                         <span class="material-symbols-outlined text-primary text-lg">mail</span>
